@@ -1,0 +1,4 @@
+- [ ] Edit projact_page.py: Add try-except around float comparison in add_new_feature to handle ValueError.
+- [ ] Edit ProjactPageTest.py: Fix test_click_task_tile to use correct row_idx for update_status instead of hardcoded 9.
+- [ ] Edit ProjactPageTest.py: Add update_status call in test_hover_and_click_menu with row_idx=10.
+- [ ] Run tests using run_projact_tests.py to verify fixes.
