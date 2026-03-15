@@ -1,0 +1,17 @@
+{
+  "test_login.py::test_login": true,
+  "test_login.py": true,
+  "ProjactPage.py": true,
+  "ProjactPageTestMulti.py::test_title[chrome]": true,
+  "ProjactPageTestMulti.py::test_filter_and_search[chrome]": true,
+  "ProjactPageTestMulti.py::test_compare_span_text[chrome]": true,
+  "ProjactPageTestMulti.py::test_hover_and_check_title[chrome]": true,
+  "ProjactPageTestMulti.py::test_take_screenshot[chrome]": true,
+  "ProjactPageTestMulti.py::test_filter_and_search[msedge]": true,
+  "ProjactPageTestMulti.py::test_take_screenshot[msedge]": true,
+  "ProjactPageTestMulti.py::test_title[msedge]": true,
+  "ProjactPageTestMulti.py::test_hover_and_check_title[msedge]": true,
+  "ProjactPageTestMulti.py::test_compare_span_text[msedge]": true,
+  "ProjactPageTest.py::TestProjactPage::test_hover_and_check_title": true,
+  "ProjactPageTest.py::TestProjactPage::test_excel_steps": true
+}
